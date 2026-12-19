@@ -1,25 +1,73 @@
 {
   "expo": {
-    "name": "asyam-mobile",
-    "slug": "asyam-mobile",
+    "name": "Wayspent",
+    "slug": "wayspent",
+    "owner": "oznc",
+    "scheme": "asyam",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "icon": "./assets/wayspent-icon.png",
+    "userInterfaceStyle": "automatic",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": false,
+      "bundleIdentifier": "com.asyam.mobile"
     },
     "android": {
+      "package": "com.asyam.mobile",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "foregroundImage": "./assets/wayspent-adaptive-foreground.png",
+        "backgroundImage": "./assets/wayspent-adaptive-background.png",
+        "backgroundColor": "#9FD9E6"
       },
+      "permissions": [
+        "android.permission.READ_CALENDAR",
+        "android.permission.WRITE_CALENDAR"
+      ],
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/wayspent-icon.png",
+      "output": "single",
+      "bundler": "metro",
+      "name": "Wayspent",
+      "shortName": "Wayspent",
+      "themeColor": "#5EEAD4",
+      "backgroundColor": "#16151C"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "headers": {
+            "Cross-Origin-Embedder-Policy": "credentialless",
+            "Cross-Origin-Opener-Policy": "same-origin"
+          }
+        }
+      ],
+      "expo-sqlite",
+      "@react-native-community/datetimepicker",
+      "expo-sharing",
+      "expo-font",
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "Wayspent reads your calendar to find the dates of your trip stops."
+        }
+      ]
+    ],
+    "extra": {
+      "router": {
+        "headers": {
+          "Cross-Origin-Embedder-Policy": "credentialless",
+          "Cross-Origin-Opener-Policy": "same-origin"
+        },
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "4c9b24ad-ea18-47ee-903e-e52b3ef29b90"
+      }
     }
   }
 }
