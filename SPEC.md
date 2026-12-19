@@ -1,4 +1,4 @@
-# Asyam Mobile: draft spec (v0.1)
+# Wayspent: draft spec (v0.1)
 
 A new Android app built from scratch for upcoming trips. It's an open-source stack, separate from the ODC version, and no data is migrated.
 
@@ -43,7 +43,7 @@ Time rule: all times are stored in UTC. Each spending is shown in its location's
   - Lists your trips and lets you create a trip or join one with an invite code.
   - Shows the current trip at the top.
   - Opening a trip shows its Spendings.
-- **Spendings (main):** the same layout as Asyam:
+- **Spendings (main):** the same layout as the original OutSystems app:
   - Amount and currency, then a "Paid" button, with an *Extra* section for notes, type and category.
   - Search, group by day / city / category / type, and sort.
   - Collapsible groups with totals, and expandable cards with a sticky group header.

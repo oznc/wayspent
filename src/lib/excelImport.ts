@@ -2,7 +2,7 @@ import * as XLSX from 'xlsx';
 import { addDays, utcToWall, wallToUtc } from './time';
 import { CATEGORIES } from './types';
 
-// Reads a spendings sheet (the old Asyam export, or Wayspent's own export)
+// Reads a spendings sheet (the export of the original OutSystems app, or Wayspent's own export)
 // and turns it into a plan for a new trip. Pure: no database or phone APIs,
 // so it can be tested on its own.
 

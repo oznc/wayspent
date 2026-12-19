@@ -1,4 +1,4 @@
--- Asyam Mobile: Supabase schema.
+-- Wayspent: Supabase schema.
 -- Run once in the Supabase SQL editor of a new project.
 -- Every table mirrors the phone's SQLite table and adds server_updated_at,
 -- which the app uses as its pull cursor.
